@@ -26,3 +26,11 @@ multiple process restarts, splits at multiple tree levels, complete deletion,
 page reuse, duplicate insertions, missing deletions, 64-byte strings, and both
 signed integer extremes. The same suite passed AddressSanitizer and
 UndefinedBehaviorSanitizer.
+
+## Judge result
+
+- Submission: `879418` (first and only attempt).
+- Evaluated commit: `83d43497be4f3844615946a7690aa56b1d6a47af`.
+- Result: Accepted, all 48 test points, score 140.
+- Peak memory: 37,285,888 bytes; maximum database size: 16,367,616 bytes.
+- One database file; maximum individual test runtime: 557 ms.
